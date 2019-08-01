@@ -8,7 +8,7 @@
 
 ## wikiのアーカイブ
 
-[新規参加者用ToDoリスト](#)
+[新規参加者用ToDoリスト](https://github.com/calcdevelopment/IdeaShareDocuments/wiki/Introduction)
 
 ## TS勉強リンク
 
