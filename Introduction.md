@@ -32,7 +32,7 @@
 
 * [TypeScriptをはじめよう 1](https://qiita.com/Miso_DengakuTY/items/f7fb971c1d85b824f3a5)
 
-
+* [TypeScriptをはじめよう 2](https://qiita.com/Miso_DengakuTY/items/745f8e51ac34ff602850)
 
 
 
