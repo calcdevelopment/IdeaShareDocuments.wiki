@@ -20,4 +20,4 @@
 
 ## TS勉強リンク
 
-[作成中](#)
+[TypeScriptをはじめよう 1](https://qiita.com/Miso_DengakuTY/items/f7fb971c1d85b824f3a5)
