@@ -9,6 +9,7 @@
 | kakuzatou      | プロジェクトリーダー | 参加済 |  |
 | smallptarmigan |  | 参加済 |  |
 | MisoDengakuTY  |  | 参加済 |  |
+| koske1814      |  | まだ |  | 
 
 ## プロジェクトタスク管理
 
