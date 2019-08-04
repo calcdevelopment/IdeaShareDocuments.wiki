@@ -9,7 +9,7 @@
 | kakuzatou      | プロジェクトリーダー | 参加済 |  |
 | smallptarmigan |  | 参加済 |  |
 | MisoDengakuTY  |  | 参加済 |  |
-| koske1814      |  | まだ |  | 
+| koske1814      |  | 参加済 |  | 
 | flow685 |  | まだ |  |
 
  
