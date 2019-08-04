@@ -10,7 +10,7 @@
 | smallptarmigan |  | 参加済 |  |
 | MisoDengakuTY  |  | 参加済 |  |
 | koske1814      |  | 参加済 |  | 
-| flow685 |  | まだ |  |
+| flow685        |  | 参加済 |  |
 
  
 ## プロジェクトタスク管理
