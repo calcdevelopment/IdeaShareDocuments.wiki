@@ -28,6 +28,8 @@
 
 特にWeb系言語のTypeScriptを使用しての開発を予定します。
 
+勉強資料としてはMisoDengakuTYさんが作成したまとめサイトを利用します。
+
 各自、TypeScriptの勉強は以下のリンクから勉強を進めてください。
 
 * [TypeScriptをはじめよう 1](https://qiita.com/Miso_DengakuTY/items/f7fb971c1d85b824f3a5)
