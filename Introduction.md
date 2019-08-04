@@ -34,5 +34,5 @@
 
 * [TypeScriptをはじめよう 2](https://qiita.com/Miso_DengakuTY/items/745f8e51ac34ff602850)
 
-
+* [TypeScriptをはじめよう 3](https://qiita.com/Miso_DengakuTY/items/7cd1b54a9c32197168e3)
 
