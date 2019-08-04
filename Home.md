@@ -19,7 +19,7 @@
 
 ## wikiのアーカイブ
 
-[新規参加者用ToDoリスト](https://github.com/calcdevelopment/IdeaShareDocuments/wiki/Introduction)
+[新規参加者用Introduction](https://github.com/calcdevelopment/IdeaShareDocuments/wiki/Introduction)
 
 ## 類似、先行サービスまとめ
 
